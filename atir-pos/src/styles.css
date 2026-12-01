@@ -346,3 +346,7 @@ svg .arc,svg circle[stroke-dasharray]{transition:stroke-dashoffset 1s cubic-bezi
 }
 @media(max-width:700px){.top .row .chip:first-child{display:none}}
 .big .sm{white-space:nowrap}
+/* Telefonda sahifa surilishi uchun */
+.app{overflow:hidden}
+.main{min-height:0;min-width:0}
+.page{min-height:0;-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
